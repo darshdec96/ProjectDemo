@@ -1,2 +1,1 @@
-#BOND#
-#JAMES#
+TEXT
